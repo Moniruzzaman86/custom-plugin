@@ -1,0 +1,18 @@
+.summary.entry-summary .price {
+    display: none;
+}
+.show-price{
+    display: block !important;
+}
+.remove-price{
+    display: none !important;
+}
+
+button.button.size-chart-button {
+    margin-left: 5px !important;
+    padding: 10px 20px ;
+}
+
+.cart .quantity{
+    display: none !important;
+}
